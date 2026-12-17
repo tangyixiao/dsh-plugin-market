@@ -2,16 +2,16 @@
   "format": 1,
   "channels": {
     "stable": {
-      "configSha256": "6aa3acbfb2068a7aa8ccd711a2c04d0839cfb1b9eacade0320a663edb1cd57d8",
+      "configSha256": "031ab5dac23cef791af345f4a4705a4eee652608cb78459f665772913b5afcb8",
       "format": 1,
-      "generatedAt": "2026-12-17T06:35:27.767Z",
-      "indexSha256": "dd77539b3adcbd42216dfa895778164d243729878cda197f1857b5248bf5a23f",
+      "generatedAt": "2026-12-17T11:10:27.699Z",
+      "indexSha256": "4a161fee280bb2b49812103fe0ae7dba2a08c30f5abd29658a1911728e9e7da4",
       "summary": {
-        "plugins": 13804,
-        "versions": 16052,
-        "inputPlugins": 22498,
-        "conflicts": 2732,
-        "suppressedClaims": 5273
+        "plugins": 13906,
+        "versions": 16264,
+        "inputPlugins": 22644,
+        "conflicts": 2734,
+        "suppressedClaims": 5366
       },
       "market": {
         "title": {
@@ -29,31 +29,31 @@
           "pins": [
             {
               "name": "dsh-zcode-plan-bridge",
-              "version": "0.7.3"
+              "version": "0.7.4"
             },
             {
               "name": "dsh-workbuddy-connect-community",
-              "version": "0.1.29"
+              "version": "0.1.30"
             },
             {
               "name": "dsh-pr-release-workspace",
-              "version": "0.1.11"
-            },
-            {
-              "name": "dsh-provider-doctor",
-              "version": "0.1.13"
-            },
-            {
-              "name": "dsh-version-manager",
               "version": "0.1.12"
             },
             {
+              "name": "dsh-provider-doctor",
+              "version": "0.1.14"
+            },
+            {
+              "name": "dsh-version-manager",
+              "version": "0.1.13"
+            },
+            {
               "name": "dsh-task-signal",
-              "version": "0.1.4"
+              "version": "0.1.5"
             },
             {
               "name": "dsh-sylvan-appearance",
-              "version": "0.1.1"
+              "version": "0.1.2"
             }
           ]
         },
@@ -64,11 +64,11 @@
           "homepage": "https://awesome-dsh-plugin.com",
           "license": "CC0-1.0 catalog; individual plugin licenses remain separate",
           "licenseUrl": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/LICENSE",
-          "fetchedAt": "2026-12-17T06:35:19.475Z",
-          "sha256": "5760101efb55e92bca4d8d22973d6b363c81a60625e3c8cb5575fb3c826c6e23",
-          "bytes": 6880140,
-          "plugins": 8397,
-          "versions": 8397
+          "fetchedAt": "2026-12-17T11:10:18.356Z",
+          "sha256": "9b9be005b249c17dae9f965f12e810b1190fa64f8305c5e8c77e259aca5a7751",
+          "bytes": 6985542,
+          "plugins": 8527,
+          "versions": 8527
         },
         {
           "id": "open",
@@ -77,11 +77,11 @@
           "homepage": "https://dshopen.org",
           "license": "GPL-3.0 source catalog; individual plugin licenses remain separate",
           "licenseUrl": "https://github.com/polang233/dsh-plugin-index/blob/main/LICENSE",
-          "fetchedAt": "2026-12-17T06:35:20.903Z",
-          "sha256": "d5558b1e4ed278cfa27f35425da7942a45ee5f958b47b1ee43148587b41f98ec",
-          "bytes": 2760662,
-          "plugins": 1714,
-          "versions": 1714
+          "fetchedAt": "2026-12-17T11:10:19.599Z",
+          "sha256": "5979d076bb9425afd4c3e72975a06850af4d5f36d83d4fa6207a85bf60b831c6",
+          "bytes": 2789455,
+          "plugins": 1731,
+          "versions": 1731
         },
         {
           "id": "marketplace",
@@ -90,7 +90,7 @@
           "homepage": "https://dshmarketplace.dev",
           "license": "API permits data reuse including commercial use; source attribution appreciated",
           "licenseUrl": "https://dshmarketplace.dev/api-docs",
-          "fetchedAt": "2026-12-17T06:35:21.526Z",
+          "fetchedAt": "2026-12-17T11:10:20.712Z",
           "sha256": "d0cfd09a2214724250ddcfba0dd2f36a13e6cf09df0dad0c44587ef64938b058",
           "bytes": 2592394,
           "plugins": 2662,
@@ -104,25 +104,25 @@
           "license": "Original translations and verification content: noncommercial reuse with source and original links; original plugin licenses remain separate",
           "licenseUrl": "https://dpharness.com/terms",
           "termsUrl": "https://dpharness.com/api-docs",
-          "fetchedAt": "2026-12-17T06:35:26.631Z",
-          "sha256": "b900a40efbc44253ca2c109cbbd0afbb7fc6e463c52c8e76cc93f65d1686a46b",
-          "bytes": 8510347,
-          "plugins": 9718,
-          "versions": 9718
+          "fetchedAt": "2026-12-17T11:10:26.464Z",
+          "sha256": "2ad6e352522e9a7ac9ada87fd8d211d862c4260511d2203896de1b8b4c32ff18",
+          "bytes": 8509450,
+          "plugins": 9717,
+          "versions": 9717
         }
       ]
     },
     "preview": {
-      "configSha256": "1ad5b1a10c11ac21e9f7ebc7d8244d18b194b50e443fcf23d152f34aaa509824",
+      "configSha256": "c90701df4951e7e7623bcd6198dcd47e3b1312c1ce16d6f07cfbe1c06f3b04e4",
       "format": 1,
-      "generatedAt": "2026-12-17T06:35:38.341Z",
-      "indexSha256": "0a3eac6981257273ad9dd866e1b4ed399c3c8875e2c1587b68d974e9b8244722",
+      "generatedAt": "2026-12-17T11:10:36.449Z",
+      "indexSha256": "3a64692f14fe1ad9482caa717c98166e1548beb544162623e316f19f45a9b5e0",
       "summary": {
-        "plugins": 13804,
-        "versions": 16052,
-        "inputPlugins": 22498,
-        "conflicts": 2732,
-        "suppressedClaims": 5273
+        "plugins": 13906,
+        "versions": 16264,
+        "inputPlugins": 22644,
+        "conflicts": 2734,
+        "suppressedClaims": 5366
       },
       "market": {
         "title": {
@@ -140,31 +140,31 @@
           "pins": [
             {
               "name": "dsh-zcode-plan-bridge",
-              "version": "0.7.3"
+              "version": "0.7.4"
             },
             {
               "name": "dsh-workbuddy-connect-community",
-              "version": "0.1.29"
+              "version": "0.1.30"
             },
             {
               "name": "dsh-pr-release-workspace",
-              "version": "0.1.11"
-            },
-            {
-              "name": "dsh-provider-doctor",
-              "version": "0.1.13"
-            },
-            {
-              "name": "dsh-version-manager",
               "version": "0.1.12"
             },
             {
+              "name": "dsh-provider-doctor",
+              "version": "0.1.14"
+            },
+            {
+              "name": "dsh-version-manager",
+              "version": "0.1.13"
+            },
+            {
               "name": "dsh-task-signal",
-              "version": "0.1.4"
+              "version": "0.1.5"
             },
             {
               "name": "dsh-sylvan-appearance",
-              "version": "0.1.1"
+              "version": "0.1.2"
             }
           ]
         },
@@ -175,11 +175,11 @@
           "homepage": "https://awesome-dsh-plugin.com",
           "license": "CC0-1.0 catalog; individual plugin licenses remain separate",
           "licenseUrl": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/LICENSE",
-          "fetchedAt": "2026-12-17T06:35:29.456Z",
-          "sha256": "5760101efb55e92bca4d8d22973d6b363c81a60625e3c8cb5575fb3c826c6e23",
-          "bytes": 6880140,
-          "plugins": 8397,
-          "versions": 8397
+          "fetchedAt": "2026-12-17T11:10:28.965Z",
+          "sha256": "9b9be005b249c17dae9f965f12e810b1190fa64f8305c5e8c77e259aca5a7751",
+          "bytes": 6985542,
+          "plugins": 8527,
+          "versions": 8527
         },
         {
           "id": "open",
@@ -188,11 +188,11 @@
           "homepage": "https://dshopen.org",
           "license": "GPL-3.0 source catalog; individual plugin licenses remain separate",
           "licenseUrl": "https://github.com/polang233/dsh-plugin-index/blob/main/LICENSE",
-          "fetchedAt": "2026-12-17T06:35:30.966Z",
-          "sha256": "d5558b1e4ed278cfa27f35425da7942a45ee5f958b47b1ee43148587b41f98ec",
-          "bytes": 2760662,
-          "plugins": 1714,
-          "versions": 1714
+          "fetchedAt": "2026-12-17T11:10:30.026Z",
+          "sha256": "5979d076bb9425afd4c3e72975a06850af4d5f36d83d4fa6207a85bf60b831c6",
+          "bytes": 2789455,
+          "plugins": 1731,
+          "versions": 1731
         },
         {
           "id": "marketplace",
@@ -201,7 +201,7 @@
           "homepage": "https://dshmarketplace.dev",
           "license": "API permits data reuse including commercial use; source attribution appreciated",
           "licenseUrl": "https://dshmarketplace.dev/api-docs",
-          "fetchedAt": "2026-12-17T06:35:31.326Z",
+          "fetchedAt": "2026-12-17T11:10:30.732Z",
           "sha256": "d0cfd09a2214724250ddcfba0dd2f36a13e6cf09df0dad0c44587ef64938b058",
           "bytes": 2592394,
           "plugins": 2662,
@@ -215,14 +215,14 @@
           "license": "Original translations and verification content: noncommercial reuse with source and original links; original plugin licenses remain separate",
           "licenseUrl": "https://dpharness.com/terms",
           "termsUrl": "https://dpharness.com/api-docs",
-          "fetchedAt": "2026-12-17T06:35:37.113Z",
-          "sha256": "b900a40efbc44253ca2c109cbbd0afbb7fc6e463c52c8e76cc93f65d1686a46b",
-          "bytes": 8510347,
-          "plugins": 9718,
-          "versions": 9718
+          "fetchedAt": "2026-12-17T11:10:35.341Z",
+          "sha256": "2ad6e352522e9a7ac9ada87fd8d211d862c4260511d2203896de1b8b4c32ff18",
+          "bytes": 8509450,
+          "plugins": 9717,
+          "versions": 9717
         }
       ]
     }
   },
-  "contentSha256": "dff55f647fdc714557848ab3e8c60abb97dd9018f6ba1f17974d6f4b5022b4c0"
+  "contentSha256": "de99885dafae84592a5f9dedca722c051596503c412606051e639ede9228cb7a"
 }
