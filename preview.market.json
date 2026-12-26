@@ -48,51 +48,51 @@
     {
       "name": "dsh-zcode-plan-bridge",
       "icon": "https://tangyixiao.github.io/dsh-plugin-market/assets/dsh-zcode-plan-bridge.webp",
-      "version": "0.7.6",
+      "version": "0.7.7",
       "repository": "https://github.com/tangyixiao/dsh-zcode-plan-bridge",
       "title": "ZCode Plan Bridge（工具箱）"
     },
     {
       "name": "dsh-workbuddy-connect-community",
       "icon": "https://tangyixiao.github.io/dsh-plugin-market/assets/dsh-workbuddy-connect-community.webp",
-      "version": "0.1.33",
+      "version": "0.1.34",
       "repository": "https://github.com/tangyixiao/dsh-workbuddy-connect-community",
       "title": "WorkBuddy Connect Community（预览）"
     },
     {
       "name": "dsh-pr-release-workspace",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "repository": "https://github.com/tangyixiao/dsh-pr-release-workspace",
       "title": "PR & Release Workspace",
       "icon": "https://tangyixiao.github.io/dsh-plugin-market/assets/dsh-pr-release-workspace.webp"
     },
     {
       "name": "dsh-provider-doctor",
-      "version": "0.1.15",
+      "version": "0.1.16",
       "repository": "https://github.com/tangyixiao/dsh-provider-doctor",
       "title": "DSH Provider Doctor",
       "icon": "https://tangyixiao.github.io/dsh-plugin-market/assets/dsh-provider-doctor.webp"
     },
     {
       "name": "dsh-version-manager",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "repository": "https://github.com/tangyixiao/dsh-version-manager",
       "title": "DSH Version Manager",
       "icon": "https://tangyixiao.github.io/dsh-plugin-market/assets/dsh-version-manager.webp"
     },
     {
       "name": "dsh-task-signal",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "repository": "https://github.com/tangyixiao/dsh-task-signal",
       "title": "Task Signal · 任务提示音",
       "icon": "https://raw.githubusercontent.com/tangyixiao/dsh-task-signal/main/assets/logo.webp"
     },
     {
       "name": "dsh-sylvan-appearance",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "repository": "https://github.com/tangyixiao/dsh-sylvan-appearance",
       "title": "DSH 外观 · Sylvan",
-      "icon": "https://raw.githubusercontent.com/tangyixiao/dsh-sylvan-appearance/v0.1.3/icon.png"
+      "icon": "https://raw.githubusercontent.com/tangyixiao/dsh-sylvan-appearance/v0.1.4/icon.png"
     }
   ]
 }
